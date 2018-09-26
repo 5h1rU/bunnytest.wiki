@@ -39,10 +39,12 @@ Comparing with torre.bio info you only can get public information from LinkedIn 
 CORS: Server doesn't have active the option and is not allowed consume data from external sources. This is not related to a browser bug or related to any different problem. Is a permission backend restriction.
 
 ## Alternatives
-### LinkedIn API: The use of the option called r_fullprofile on LinkedIn API is the only way to get full information from the user.
+### LinkedIn API: 
+The use of the option called r_fullprofile on LinkedIn API is the only way to get full information from the user.
 More information: https://stackoverflow.com/questions/31508923/how-to-get-linkedin-r-fullprofile-access
 
-### CORS: Add "Access-Control-Allow-Origin" to sources.
+### CORS: 
+Add "Access-Control-Allow-Origin" to sources.
 More information
 https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
 https://enable-cors.org/server.html
